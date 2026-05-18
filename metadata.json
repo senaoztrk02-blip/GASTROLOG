@@ -1,0 +1,8 @@
+{
+  "name": "GASTROLOG",
+  "description": "A modern blog for advertorial news and stories featuring student life, gluten-free living, and family traditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
